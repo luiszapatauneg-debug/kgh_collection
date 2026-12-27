@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 19:05:06",
+  "generado_en": "2026-12-27 19:06:16",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -263,7 +263,7 @@
       "nombre": "Motocicleta Enduro Doble Propósito",
       "marca": "Yamaha",
       "categoria": "Vehículos",
-      "seccion_tipo": "",
+      "seccion_tipo": "MOTOS",
       "color": "",
       "talla_version": "",
       "variante": "250cc / Año 2026 / Azul",
