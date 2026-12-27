@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-26 23:30:46",
+  "generado_en": "2026-12-26 23:34:00",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -113,9 +113,13 @@
       "descuento_divisas_pct": 0.0,
       "precio_divisas_usd": 100.0,
       "precio_bs_bcv": 94897.0,
-      "imagenes": [],
-      "cantidad_fotos": 0,
-      "fotos_archivos": [],
+      "imagenes": [
+        "fotos/GEN-002-ROJ-S_1.webp"
+      ],
+      "cantidad_fotos": 1,
+      "fotos_archivos": [
+        "fotos/GEN-002-ROJ-S_1.webp"
+      ],
       "fotos_enlaces": [],
       "enlace_ficha_local": "http://192.168.9.124:8080/producto?sku=GEN-002-ROJ-S&suc=1"
     },
@@ -142,9 +146,13 @@
       "descuento_divisas_pct": 0.0,
       "precio_divisas_usd": 100.0,
       "precio_bs_bcv": 94897.0,
-      "imagenes": [],
-      "cantidad_fotos": 0,
-      "fotos_archivos": [],
+      "imagenes": [
+        "fotos/GEN-002-VER-L_1.webp"
+      ],
+      "cantidad_fotos": 1,
+      "fotos_archivos": [
+        "fotos/GEN-002-VER-L_1.webp"
+      ],
       "fotos_enlaces": [],
       "enlace_ficha_local": "http://192.168.9.124:8080/producto?sku=GEN-002-VER-L&suc=1"
     },
