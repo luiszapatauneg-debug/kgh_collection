@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 19:06:16",
+  "generado_en": "2026-12-27 19:07:07",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -295,7 +295,7 @@
       "codigo_modelo": "MOT-002",
       "nombre": "moto yamaha",
       "marca": "Yamaha",
-      "categoria": "motos",
+      "categoria": "Vehículos",
       "seccion_tipo": "MOTOS",
       "color": "",
       "talla_version": "",
