@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 12:37:08",
+  "generado_en": "2026-12-27 19:03:35",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -26,7 +26,7 @@
   ],
   "descuento_divisas_anti_choque": true,
   "cupones": [],
-  "total_productos": 8,
+  "total_productos": 9,
   "productos": [
     {
       "id": 5,
@@ -287,6 +287,35 @@
         "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900&q=85"
       ],
       "enlace_ficha_local": "http://192.168.9.124:8080/producto?sku=MOT-001&suc=1"
+    },
+    {
+      "id": 14,
+      "sku": "MOT-002",
+      "codigo_modelo": "MOT-002",
+      "nombre": "moto yamaha",
+      "marca": "Yamaha",
+      "categoria": "motos",
+      "seccion_tipo": "",
+      "color": "",
+      "talla_version": "",
+      "variante": "rojo",
+      "stock": 0,
+      "disponible": false,
+      "precio_base_usd": 2500.0,
+      "iva_pct": 0.0,
+      "precio_usd": 2500.0,
+      "promo_pct": 0.0,
+      "promo_nombre": "",
+      "promo_fecha_fin": "",
+      "precio_final_usd": 2500.0,
+      "descuento_divisas_pct": 10.0,
+      "precio_divisas_usd": 2250.0,
+      "precio_bs_bcv": 2372425.0,
+      "imagenes": [],
+      "cantidad_fotos": 0,
+      "fotos_archivos": [],
+      "fotos_enlaces": [],
+      "enlace_ficha_local": "http://192.168.9.124:8080/producto?sku=MOT-002&suc=1"
     }
   ]
 }
