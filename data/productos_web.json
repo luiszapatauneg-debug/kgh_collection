@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 19:03:50",
+  "generado_en": "2026-12-27 19:04:39",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -14,7 +14,8 @@
     "DAMA",
     "CABALLERO",
     "UNISEX",
-    "INFANTIL"
+    "INFANTIL",
+    "MOTOS"
   ],
   "descuento_divisas_activo": true,
   "descuento_divisas_pct": 10.0,
