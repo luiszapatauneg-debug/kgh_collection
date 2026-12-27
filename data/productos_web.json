@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 12:02:34",
+  "generado_en": "2026-12-27 12:06:37",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -238,13 +238,13 @@
       "precio_base_usd": 22.0,
       "iva_pct": 0.0,
       "precio_usd": 22.0,
-      "promo_pct": 0.0,
-      "promo_nombre": "",
-      "promo_fecha_fin": "",
-      "precio_final_usd": 22.0,
-      "descuento_divisas_pct": 10.0,
-      "precio_divisas_usd": 19.8,
-      "precio_bs_bcv": 20877.34,
+      "promo_pct": 16.0,
+      "promo_nombre": "promoi camisa (Marca Levis -16%)",
+      "promo_fecha_fin": "2026-12-30",
+      "precio_final_usd": 18.48,
+      "descuento_divisas_pct": 0.0,
+      "precio_divisas_usd": 18.48,
+      "precio_bs_bcv": 17536.97,
       "imagenes": [
         "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=900&q=85"
       ],
