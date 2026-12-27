@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 00:55:16",
+  "generado_en": "2026-12-27 00:55:59",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -39,7 +39,7 @@
       "color": "",
       "talla_version": "",
       "variante": "1TB / PCIe 4.0",
-      "stock": 7,
+      "stock": 6,
       "disponible": true,
       "precio_base_usd": 68.0,
       "iva_pct": 0.0,
@@ -167,7 +167,7 @@
       "color": "",
       "talla_version": "",
       "variante": "Modelo TKL / Negro",
-      "stock": 12,
+      "stock": 11,
       "disponible": true,
       "precio_base_usd": 38.0,
       "iva_pct": 0.0,
