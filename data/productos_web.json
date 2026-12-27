@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-27 12:06:37",
+  "generado_en": "2026-12-27 12:37:08",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -39,7 +39,7 @@
       "color": "",
       "talla_version": "",
       "variante": "1TB / PCIe 4.0",
-      "stock": 5,
+      "stock": 4,
       "disponible": true,
       "precio_base_usd": 68.0,
       "iva_pct": 0.0,
@@ -233,7 +233,7 @@
       "color": "",
       "talla_version": "",
       "variante": "Talla M / Azul Marino",
-      "stock": 6,
+      "stock": 5,
       "disponible": true,
       "precio_base_usd": 22.0,
       "iva_pct": 0.0,
