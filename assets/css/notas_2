@@ -2,6 +2,9 @@
 >> git commit -m "novena prueba para ver como se ve el principio "                                                    
 >>git push
 
+flex-wrap: nowrap; /* 👈 Evita que se bajen de línea */
+
+
 document.body.classList.remove('pagina-inicio');
 
         const catLimpia = categoriaFiltro.toLowerCase().trim();
