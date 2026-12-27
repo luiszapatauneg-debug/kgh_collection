@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-26 23:46:28",
+  "generado_en": "2026-12-27 00:55:16",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -233,7 +233,7 @@
       "color": "",
       "talla_version": "",
       "variante": "Talla M / Azul Marino",
-      "stock": 10,
+      "stock": 9,
       "disponible": true,
       "precio_base_usd": 22.0,
       "iva_pct": 0.0,
@@ -266,7 +266,7 @@
       "color": "",
       "talla_version": "",
       "variante": "250cc / Año 2026 / Azul",
-      "stock": 2,
+      "stock": 1,
       "disponible": true,
       "precio_base_usd": 2490.0,
       "iva_pct": 0.0,
