@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-28 01:53:26",
+  "generado_en": "2026-12-28 01:53:42",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -200,7 +200,7 @@
       "color": "",
       "talla_version": "",
       "variante": "Blanco Mate",
-      "stock": 3,
+      "stock": 8,
       "disponible": true,
       "precio_base_usd": 25.0,
       "iva_pct": 0.0,
