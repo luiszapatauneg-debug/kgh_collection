@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-28 01:33:54",
+  "generado_en": "2026-12-28 01:34:13",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -134,7 +134,7 @@
       "color": "verde",
       "talla_version": "l",
       "variante": "Color verde · Talla/Ver l",
-      "stock": 6,
+      "stock": 11,
       "disponible": true,
       "precio_base_usd": 100.0,
       "iva_pct": 0.0,
