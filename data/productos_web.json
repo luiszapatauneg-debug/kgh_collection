@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-28 01:48:03",
+  "generado_en": "2026-12-28 01:52:19",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -39,7 +39,7 @@
       "color": "",
       "talla_version": "",
       "variante": "1TB / PCIe 4.0",
-      "stock": 4,
+      "stock": 9,
       "disponible": true,
       "precio_base_usd": 68.0,
       "iva_pct": 0.0,
@@ -419,7 +419,7 @@
       "color": "",
       "talla_version": "",
       "variante": "250cc / Año 2026 / Azul",
-      "stock": 42,
+      "stock": 47,
       "disponible": true,
       "precio_base_usd": 2490.0,
       "iva_pct": 0.0,
