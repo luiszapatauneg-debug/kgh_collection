@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generado_en": "2026-12-28 01:54:13",
+  "generado_en": "2026-12-29 21:20:34",
   "negocio": "Boutique & Concesionario C.A.",
   "telefono": "+58 414-0000000",
   "sucursal": {
@@ -9,7 +9,7 @@
     "nombre": "Sucursal Principal (Alta Vista)"
   },
   "sucursal_id": 1,
-  "tasa_bcv": 949.22,
+  "tasa_bcv": 950.05,
   "secciones": [
     "DAMA",
     "CABALLERO",
@@ -50,7 +50,7 @@
       "precio_final_usd": 68.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 61.2,
-      "precio_bs_bcv": 64546.96,
+      "precio_bs_bcv": 64603.4,
       "imagenes": [
         "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=900&q=85"
       ],
@@ -112,7 +112,7 @@
       "precio_final_usd": 100.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 90.0,
-      "precio_bs_bcv": 94922.0,
+      "precio_bs_bcv": 95005.0,
       "imagenes": [
         "fotos/GEN-002-ROJ-S_1.webp"
       ],
@@ -145,7 +145,7 @@
       "precio_final_usd": 100.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 90.0,
-      "precio_bs_bcv": 94922.0,
+      "precio_bs_bcv": 95005.0,
       "imagenes": [
         "fotos/GEN-002-VER-L_1.webp"
       ],
@@ -178,7 +178,7 @@
       "precio_final_usd": 38.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 34.2,
-      "precio_bs_bcv": 36070.36,
+      "precio_bs_bcv": 36101.9,
       "imagenes": [
         "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=900&q=85"
       ],
@@ -211,7 +211,7 @@
       "precio_final_usd": 25.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 22.5,
-      "precio_bs_bcv": 23730.5,
+      "precio_bs_bcv": 23751.25,
       "imagenes": [
         "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=900&q=85"
       ],
@@ -244,7 +244,7 @@
       "precio_final_usd": 18.48,
       "descuento_divisas_pct": 0.0,
       "precio_divisas_usd": 18.48,
-      "precio_bs_bcv": 17541.59,
+      "precio_bs_bcv": 17556.92,
       "imagenes": [
         "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=900&q=85"
       ],
@@ -277,7 +277,7 @@
       "precio_final_usd": 21.3,
       "descuento_divisas_pct": 0.0,
       "precio_divisas_usd": 21.3,
-      "precio_bs_bcv": 20218.39,
+      "precio_bs_bcv": 20236.06,
       "imagenes": [
         "fotos/ROP-002_1.webp"
       ],
@@ -310,7 +310,7 @@
       "precio_final_usd": 126.82,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 114.14,
-      "precio_bs_bcv": 120380.08,
+      "precio_bs_bcv": 120485.34,
       "imagenes": [],
       "cantidad_fotos": 0,
       "fotos_archivos": [],
@@ -339,7 +339,7 @@
       "precio_final_usd": 126.82,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 114.14,
-      "precio_bs_bcv": 120380.08,
+      "precio_bs_bcv": 120485.34,
       "imagenes": [
         "fotos/ROP-003-NEG-S_1.webp"
       ],
@@ -372,7 +372,7 @@
       "precio_final_usd": 126.82,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 114.14,
-      "precio_bs_bcv": 120380.08,
+      "precio_bs_bcv": 120485.34,
       "imagenes": [],
       "cantidad_fotos": 0,
       "fotos_archivos": [],
@@ -401,7 +401,7 @@
       "precio_final_usd": 126.82,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 114.14,
-      "precio_bs_bcv": 120380.08,
+      "precio_bs_bcv": 120485.34,
       "imagenes": [],
       "cantidad_fotos": 0,
       "fotos_archivos": [],
@@ -430,7 +430,7 @@
       "precio_final_usd": 2490.0,
       "descuento_divisas_pct": 10.0,
       "precio_divisas_usd": 2241.0,
-      "precio_bs_bcv": 2363557.8,
+      "precio_bs_bcv": 2365624.5,
       "imagenes": [
         "https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900&q=85"
       ],
